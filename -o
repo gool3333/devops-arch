@@ -1,9 +1,0 @@
-HTTP/1.1 200 OK
-Server: nginx
-Date: Mon, 30 Nov 2026 17:04:08 GMT
-Content-Type: application/json; charset=utf-8
-Transfer-Encoding: chunked
-Connection: keep-alive
-X-Upstream: 172.18.0.4:8080
-X-Request-ID: a4144f1ab25b7e23dcc1d3b71204b3fa
-
